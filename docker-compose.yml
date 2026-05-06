@@ -1,0 +1,9 @@
+services:
+  proxy:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PROXY_HOST=
+      - PROXY_PROTOCOL=https
+    restart: unless-stopped
